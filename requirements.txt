@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+requests
+pillow
+numpy
+scikit-learn
+tensorflow
+python-multipart
